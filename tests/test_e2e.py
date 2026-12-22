@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: AGPL-3.0-only
+# Copyright (C) 2025-2026 arboeh
+
 # tests/test_e2e.py
 
 """End-to-End Tests - Kompletter Workflow: Modbus → Transform → Filter → MQTT"""

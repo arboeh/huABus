@@ -5,6 +5,17 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.14.0] - 2026-12-22
+
+### Changed
+
+- **License**: huABus is now licensed under AGPL-3.0-only (was MIT). The `huawei-solar` library it depends on is AGPL-3.0. Versions up to and including 1.13.0 remain under MIT.
+- **Notices**: new `NOTICE` file with copyright, the MIT notice for portions derived from Marcus Jaschen's work, and the name/logo terms. Source files carry SPDX license headers.
+
+### Dependencies
+
+- **huawei-solar** 3.0.7 -> 3.1.0 (AGPL-3.0).
+
 ## [1.13.0] - 2026-11-07
 
 ### Added

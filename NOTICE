@@ -1,0 +1,52 @@
+huABus
+Copyright (C) 2025-2026 arboeh
+
+huABus is licensed under the GNU Affero General Public License,
+version 3 only (AGPL-3.0-only). See the file LICENSE for the full text.
+Versions up to and including 1.13.0 were released under the MIT License.
+
+Name and logo
+-------------
+
+The name "huABus" and the AB logo are not covered by the AGPL-3.0 license
+grant. Forks and derived works must not use them in a way that suggests
+they are the original project or endorsed by it.
+
+Third-party notices
+-------------------
+
+Portions of this software (the files marked "Portions Copyright (c) 2024
+Marcus Jaschen (MIT, see NOTICE)" in their header) are derived from work by
+Marcus Jaschen and remain available under the MIT License:
+
+    MIT License
+
+    Copyright (c) 2024 Marcus Jaschen
+
+    Permission is hereby granted, free of charge, to any person obtaining a
+    copy of this software and associated documentation files (the
+    "Software"), to deal in the Software without restriction, including
+    without limitation the rights to use, copy, modify, merge, publish,
+    distribute, sublicense, and/or sell copies of the Software, and to
+    permit persons to whom the Software is furnished to do so, subject to
+    the following conditions:
+
+    The above copyright notice and this permission notice shall be included
+    in all copies or substantial portions of the Software.
+
+    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+    OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+    MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+    IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+    CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+    TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+    SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+The MIT-licensed portions are combined with AGPL-3.0-only code in this
+project; the combined work is distributed under AGPL-3.0-only.
+
+Dependencies
+------------
+
+huABus depends on the "huawei-solar" library (AGPL-3.0), which is installed
+separately and keeps its own license.

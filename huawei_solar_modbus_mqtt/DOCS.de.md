@@ -391,6 +391,10 @@ Wenn Sie konstant >1s pro Register sehen, deutet dies auf Netzwerk- oder Hardwar
 - Filter-Zusammenfassungen für Datenqualität beobachten
 - Slave ID-Erkennungsversuche in DEBUG-Logs beobachten
 
+## Lizenz
+
+huABus steht unter AGPL-3.0-only, siehe [LICENSE](https://github.com/arboeh/huABus/blob/main/LICENSE). Versionen bis einschließlich 1.13.0 waren MIT. Copyright und Drittkomponenten-Hinweise: [NOTICE](https://github.com/arboeh/huABus/blob/main/NOTICE).
+
 ## Support
 
 - **GitHub:** [arboeh/huABus](https://github.com/arboeh/huABus)

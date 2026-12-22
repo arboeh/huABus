@@ -376,6 +376,10 @@ If you consistently see >1s per register, this indicates network or hardware iss
 - Monitor filter summaries for data quality
 - Watch Slave ID detection attempts in DEBUG logs
 
+## License
+
+huABus is licensed under AGPL-3.0-only, see [LICENSE](https://github.com/arboeh/huABus/blob/main/LICENSE). Versions up to and including 1.13.0 were MIT. Copyright and third-party notices: [NOTICE](https://github.com/arboeh/huABus/blob/main/NOTICE).
+
 ## Support
 
 - **GitHub:** [arboeh/huABus](https://github.com/arboeh/huABus)

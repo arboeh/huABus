@@ -1,3 +1,7 @@
+# SPDX-License-Identifier: AGPL-3.0-only
+# Copyright (C) 2025-2026 arboeh
+# Portions Copyright (c) 2024 Marcus Jaschen (MIT, see NOTICE)
+
 # huawei_solar_modbus_mqtt/bridge/config/registers.py
 
 """Essential Modbus registers for Huawei SUN2000 inverters.
