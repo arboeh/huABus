@@ -1,4 +1,7 @@
 #!/usr/bin/with-contenv bashio
+# SPDX-License-Identifier: AGPL-3.0-only
+# Copyright (C) 2025-2026 arboeh
+# Portions Copyright (c) 2024 Marcus Jaschen (MIT, see NOTICE)
 # shellcheck shell=bash
 # shellcheck disable=SC1008
 

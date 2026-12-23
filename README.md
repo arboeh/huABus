@@ -8,7 +8,7 @@
 [![codecov](https://codecov.io/gh/arboeh/huABus/branch/main/graph/badge.svg)](https://codecov.io/gh/arboeh/huABus)
 [![Security](https://img.shields.io/badge/Security-Policy-blue?logo=github)](https://github.com/arboeh/huABus/blob/main/SECURITY.md)  
 [![maintained](https://img.shields.io/maintenance/yes/2026)](https://github.com/arboeh/huABus/graphs/commit-activity)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/arboeh/huABus/blob/main/LICENSE)  
+[![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0--only-blue.svg)](https://github.com/arboeh/huABus/blob/main/LICENSE)  
 [![aarch64](https://img.shields.io/badge/aarch64-yes-green.svg)](https://github.com/arboeh/huABus)
 [![amd64](https://img.shields.io/badge/amd64-yes-green.svg)](https://github.com/arboeh/huABus)
 [![armhf](https://img.shields.io/badge/armhf-yes-green.svg)](https://github.com/arboeh/huABus)
@@ -163,14 +163,22 @@ Both share the same limitation - only **ONE Modbus connection**. To use both sim
 ## Latest Updates
 See [CHANGELOG.md](huawei_solar_modbus_mqtt/CHANGELOG.md) for detailed release notes.
 
+- **v1.14.0:** License changed to AGPL-3.0-only (versions up to 1.13.0 are MIT), see [NOTICE](NOTICE). Library update to huawei-solar 3.1.0
 - **v1.13.0:** Derived sensors (house power, autarky, self-consumption, PV power per string, battery charge/discharge split) and bridge diagnostic entities (errors, cycle duration, uptime, batch mode). No extra Modbus reads
 - **v1.12.0:** Start without broker or inverter no longer exits: MQTT, Modbus and Slave ID detection are retried with backoff (5 s, doubling, max 60 s). Broker outage during operation skips the cycle instead of exiting, status `online` only after confirmed publish, clean MQTT connect cleanup, `ModbusConnectionError` handled during setup, clean shutdown on SIGTERM during startup
 - ✅ **v1.11.0:** Library upgrade to huawei-solar 3.0.7 (tModbus transport), Python >=3.12, narrowed exception handling to READ_EXCEPTIONS, `get_error_tracker()` accessor, test coverage 93.23% → 93.33%, SECURITY.md updated (supported versions, 93% coverage), dependency changes (removed pymodbus/backoff/pytz, added tmodbus/serialx/tenacity)
 - ✅ **v1.10.4:** Modbus connection timeout on setup_modbus(), narrowed exception handlers in run_main_cycle to explicit RECOVERABLE_EXCEPTIONS, typed ErrorType in error tracker
 
 
+## License
+
+huABus is licensed under the GNU Affero General Public License v3.0 only (AGPL-3.0-only), see [LICENSE](LICENSE). Versions up to and including 1.13.0 were released under the MIT License.
+
+- [NOTICE](NOTICE): copyright, the MIT notice for portions derived from Marcus Jaschen's work, and third-party notes.
+- The name "huABus" and the AB logo are not covered by the license grant. Forks and derived works must not use them in a way that suggests they are the original project or endorsed by it.
+
 ## Credits
 
 **Based on:** [mjaschen/huawei-solar-modbus-to-mqtt](https://github.com/mjaschen/huawei-solar-modbus-to-mqtt)  
 **Uses library:** [wlcrs/huawei-solar-lib](https://github.com/wlcrs/huawei-solar-lib)  
-**Developed by:** [arboeh](https://github.com/arboeh) | **License:** MIT
+**Developed by:** [arboeh](https://github.com/arboeh) | **License:** AGPL-3.0-only (up to 1.13.0: MIT)

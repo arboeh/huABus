@@ -6,7 +6,7 @@
 [![codecov](https://codecov.io/gh/arboeh/huABus/branch/main/graph/badge.svg)](https://codecov.io/gh/arboeh/huABus)
 [![Security](https://img.shields.io/badge/Security-Policy-blue?logo=github)](https://github.com/arboeh/huABus/blob/main/SECURITY.md)  
 [![maintained](https://img.shields.io/maintenance/yes/2026)](https://github.com/arboeh/huABus/graphs/commit-activity)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/arboeh/huABus/blob/main/LICENSE)  
+[![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0--only-blue.svg)](https://github.com/arboeh/huABus/blob/main/LICENSE)  
 [![aarch64](https://img.shields.io/badge/aarch64-yes-green.svg)](https://github.com/arboeh/huABus)
 [![amd64](https://img.shields.io/badge/amd64-yes-green.svg)](https://github.com/arboeh/huABus)
 [![armhf](https://img.shields.io/badge/armhf-yes-green.svg)](https://github.com/arboeh/huABus)
@@ -40,3 +40,7 @@ with automatic Home Assistant discovery.
 - **Batch Reading Mode** (optional) — up to 75% faster Modbus cycles with automatic fallback to sequential mode
 - **Multi-architecture support** (aarch64, amd64, armhf, armv7, i386)
 - **Performance**: ~2-5s read cycle, configurable poll interval (30-60s recommended)
+
+## License
+
+huABus is licensed under AGPL-3.0-only ([LICENSE](https://github.com/arboeh/huABus/blob/main/LICENSE)). Versions up to and including 1.13.0 were MIT. The name "huABus" and the AB logo are not covered by the license grant ([NOTICE](https://github.com/arboeh/huABus/blob/main/NOTICE)).
