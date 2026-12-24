@@ -3,9 +3,9 @@
   <img alt="huABus" src="https://raw.githubusercontent.com/arboeh/huABus/main/images/heading.svg" height="40">
 </picture>
 
-**English** | [Deutsch](README.de.md)
-
 ---
+
+**English** | [Deutsch](README.de.md)
 
 [![CI](https://github.com/arboeh/huABus/actions/workflows/ci.yaml/badge.svg)](https://github.com/arboeh/huABus/actions/workflows/ci.yaml)
 [![CodeQL](https://github.com/arboeh/huABus/actions/workflows/dynamic/github-code-scanning/codeql/badge.svg)](https://github.com/arboeh/huABus/security/code-scanning)
