@@ -3,15 +3,13 @@
   <img alt="huABus" src="https://raw.githubusercontent.com/arboeh/huABus/main/images/heading.svg" height="40">
 </picture>
 
----
-
-**English** | [Deutsch](README.de.md)
-
 [![CI](https://github.com/arboeh/huABus/actions/workflows/ci.yaml/badge.svg)](https://github.com/arboeh/huABus/actions/workflows/ci.yaml)
 [![CodeQL](https://github.com/arboeh/huABus/actions/workflows/dynamic/github-code-scanning/codeql/badge.svg)](https://github.com/arboeh/huABus/security/code-scanning)
 [![codecov](https://codecov.io/gh/arboeh/huABus/graph/badge.svg)](https://codecov.io/gh/arboeh/huABus)
 [![Release](https://img.shields.io/github/v/release/arboeh/huABus)](https://github.com/arboeh/huABus/releases)
 [![License: AGPL-3.0-only](https://img.shields.io/badge/license-AGPL--3.0--only-blue.svg)](LICENSE)
+
+**English** | [Deutsch](README.de.md)
 
 ### Huawei Solar Modbus to Home Assistant via MQTT + Auto-Discovery
 
