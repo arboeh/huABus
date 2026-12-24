@@ -1,19 +1,17 @@
-🇬🇧 **English** | [🇩🇪 Deutsch](README.de.md)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arboeh/huABus/main/images/heading-dark.svg">
+  <img alt="huABus" src="https://raw.githubusercontent.com/arboeh/huABus/main/images/heading.svg" height="40">
+</picture>
 
-<img src="images/heading.svg" alt="huABus" height="40"/>
+**English** | [Deutsch](README.de.md)
 
-[![Home Assistant](https://img.shields.io/badge/Home%20Assistant-Add--on-41BDF5?logo=home-assistant)](https://www.home-assistant.io/)
-[![release](https://img.shields.io/github/v/release/arboeh/huABus?display_name=tag)](https://github.com/arboeh/huABus/releases/latest)
-[![Tests](https://github.com/arboeh/huABus/actions/workflows/ci.yaml/badge.svg)](https://github.com/arboeh/huABus/actions/workflows/ci.yaml)
-[![codecov](https://codecov.io/gh/arboeh/huABus/branch/main/graph/badge.svg)](https://codecov.io/gh/arboeh/huABus)
-[![Security](https://img.shields.io/badge/Security-Policy-blue?logo=github)](https://github.com/arboeh/huABus/blob/main/SECURITY.md)  
-[![maintained](https://img.shields.io/maintenance/yes/2026)](https://github.com/arboeh/huABus/graphs/commit-activity)
-[![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0--only-blue.svg)](https://github.com/arboeh/huABus/blob/main/LICENSE)  
-[![aarch64](https://img.shields.io/badge/aarch64-yes-green.svg)](https://github.com/arboeh/huABus)
-[![amd64](https://img.shields.io/badge/amd64-yes-green.svg)](https://github.com/arboeh/huABus)
-[![armhf](https://img.shields.io/badge/armhf-yes-green.svg)](https://github.com/arboeh/huABus)
-[![armv7](https://img.shields.io/badge/armv7-yes-green.svg)](https://github.com/arboeh/huABus)
-[![i386](https://img.shields.io/badge/i386-yes-green.svg)](https://github.com/arboeh/huABus)
+---
+
+[![CI](https://github.com/arboeh/huABus/actions/workflows/ci.yaml/badge.svg)](https://github.com/arboeh/huABus/actions/workflows/ci.yaml)
+[![CodeQL](https://github.com/arboeh/huABus/actions/workflows/dynamic/github-code-scanning/codeql/badge.svg)](https://github.com/arboeh/huABus/security/code-scanning)
+[![codecov](https://codecov.io/gh/arboeh/huABus/graph/badge.svg)](https://codecov.io/gh/arboeh/huABus)
+[![Release](https://img.shields.io/github/v/release/arboeh/huABus)](https://github.com/arboeh/huABus/releases)
+[![License: AGPL-3.0-only](https://img.shields.io/badge/license-AGPL--3.0--only-blue.svg)](LICENSE)
 
 ### Huawei Solar Modbus to Home Assistant via MQTT + Auto-Discovery
 
@@ -46,6 +44,12 @@
 - **Multi Architecture:** Home Assistant add-on builds via explicit `build.yaml` base image mapping
 
 ## 🚀 Quick Start
+
+[![aarch64](https://img.shields.io/badge/aarch64-yes-green.svg)](https://github.com/arboeh/huABus)
+[![amd64](https://img.shields.io/badge/amd64-yes-green.svg)](https://github.com/arboeh/huABus)
+[![armhf](https://img.shields.io/badge/armhf-yes-green.svg)](https://github.com/arboeh/huABus)
+[![armv7](https://img.shields.io/badge/armv7-yes-green.svg)](https://github.com/arboeh/huABus)
+[![i386](https://img.shields.io/badge/i386-yes-green.svg)](https://github.com/arboeh/huABus)
 
 1. [![Add Repository](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Farboeh%2FhuABus)
 2. Install "huABus | Huawei Solar Modbus to MQTT"
