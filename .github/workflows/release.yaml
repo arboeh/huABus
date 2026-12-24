@@ -20,15 +20,27 @@ concurrency:
 jobs:
   release:
     # Only in the production repo; the dev repo carries this file but must not release.
-    if: github.repository == 'arboeh/huABus' && github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'push'
+    # head_repository check: never check out and release code from a fork (CodeQL actions/untrusted-checkout).
+    if: github.repository == 'arboeh/huABus' && github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'push' && github.event.workflow_run.head_repository.full_name == github.repository
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    env:
+      GH_REPO: ${{ github.repository }} # gh has no git checkout to infer the repository from
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v7.0.1
-        with:
-          ref: ${{ github.event.workflow_run.head_sha }}
+      # No checkout (CodeQL actions/untrusted-checkout): only two text files of the tested
+      # commit are read through the API, nothing from it is executed.
+      - name: Fetch version and changelog
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SHA: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          mkdir -p huawei_solar_modbus_mqtt
+          for file in config.yaml CHANGELOG.md; do
+            gh api -H "Accept: application/vnd.github.raw+json" \
+              "repos/$GH_REPO/contents/huawei_solar_modbus_mqtt/$file?ref=$SHA" > "huawei_solar_modbus_mqtt/$file"
+          done
 
       - name: Read version
         id: version
